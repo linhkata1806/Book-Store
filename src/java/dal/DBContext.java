@@ -24,7 +24,7 @@ public class DBContext {
         try {
             Class.forName("com.microsoft.sqlserver.jdbc.SQLServerDriver");
             String url = "jdbc:sqlserver://localhost:1433;databaseName=4USER_PRJ301;encrypt=true;trustServerCertificate=true;";
-            String user = "se";
+            String user = "sa";
             String password = "12345";
             connection = DriverManager.getConnection(url, user, password);
             return connection;
